@@ -337,3 +337,6 @@ body.lb-open { overflow: hidden; }
   .ticker { -webkit-mask-image: none; mask-image: none; max-height: 3.4rem; }
   ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; }
 }
+
+/* pied de page : texte et icônes sur la même ligne médiane */
+.foot__in { align-items: center; }
